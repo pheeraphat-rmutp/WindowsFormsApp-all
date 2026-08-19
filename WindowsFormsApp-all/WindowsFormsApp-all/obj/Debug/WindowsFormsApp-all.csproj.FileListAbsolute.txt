@@ -1,0 +1,27 @@
+D:\PHEERAPHAT.S2\WindowsFormsApp-all\WindowsFormsApp-all\obj\Debug\WindowsFormsApp-all.csproj.AssemblyReference.cache
+D:\PHEERAPHAT.S2\WindowsFormsApp-all\WindowsFormsApp-all\obj\Debug\WindowsFormsApp_all.Properties.Resources.resources
+D:\PHEERAPHAT.S2\WindowsFormsApp-all\WindowsFormsApp-all\obj\Debug\WindowsFormsApp-all.csproj.GenerateResource.cache
+D:\PHEERAPHAT.S2\WindowsFormsApp-all\WindowsFormsApp-all\obj\Debug\WindowsFormsApp-all.csproj.CoreCompileInputs.cache
+D:\PHEERAPHAT.S2\WindowsFormsApp-all\WindowsFormsApp-all\bin\Debug\WindowsFormsApp-all.exe.config
+D:\PHEERAPHAT.S2\WindowsFormsApp-all\WindowsFormsApp-all\bin\Debug\WindowsFormsApp-all.exe
+D:\PHEERAPHAT.S2\WindowsFormsApp-all\WindowsFormsApp-all\bin\Debug\WindowsFormsApp-all.pdb
+D:\PHEERAPHAT.S2\WindowsFormsApp-all\WindowsFormsApp-all\obj\Debug\WindowsFormsApp-all.exe
+D:\PHEERAPHAT.S2\WindowsFormsApp-all\WindowsFormsApp-all\obj\Debug\WindowsFormsApp-all.pdb
+D:\PHEERAPHAT.S2\WindowsFormsApp-all\WindowsFormsApp-all\obj\Debug\WindowsFormsApp_Flowchart_Pheeraphat.MainBox.resources
+D:\PHEERAPHAT.S2\WindowsFormsApp-all\WindowsFormsApp-all\obj\Debug\WindowsFormsApp_all.pheeraphat4.resources
+D:\PHEERAPHAT.S2\WindowsFormsApp-all\WindowsFormsApp-all\obj\Debug\WindowsFormsApp_all.pheeraphat5.resources
+C:\Users\Master1203\Pictures\Camera Roll\PHEERAPHAT.S2\WindowsFormsApp-all\WindowsFormsApp-all\bin\Debug\WindowsFormsApp-all.exe.config
+C:\Users\Master1203\Pictures\Camera Roll\PHEERAPHAT.S2\WindowsFormsApp-all\WindowsFormsApp-all\bin\Debug\WindowsFormsApp-all.exe
+C:\Users\Master1203\Pictures\Camera Roll\PHEERAPHAT.S2\WindowsFormsApp-all\WindowsFormsApp-all\bin\Debug\WindowsFormsApp-all.pdb
+C:\Users\Master1203\Pictures\Camera Roll\PHEERAPHAT.S2\WindowsFormsApp-all\WindowsFormsApp-all\obj\Debug\WindowsFormsApp-all.csproj.AssemblyReference.cache
+C:\Users\Master1203\Pictures\Camera Roll\PHEERAPHAT.S2\WindowsFormsApp-all\WindowsFormsApp-all\obj\Debug\WindowsFormsApp_Flowchart_Pheeraphat.MainBox.resources
+C:\Users\Master1203\Pictures\Camera Roll\PHEERAPHAT.S2\WindowsFormsApp-all\WindowsFormsApp-all\obj\Debug\WindowsFormsApp_all.pheeraphat4.resources
+C:\Users\Master1203\Pictures\Camera Roll\PHEERAPHAT.S2\WindowsFormsApp-all\WindowsFormsApp-all\obj\Debug\WindowsFormsApp_all.pheeraphat5.resources
+C:\Users\Master1203\Pictures\Camera Roll\PHEERAPHAT.S2\WindowsFormsApp-all\WindowsFormsApp-all\obj\Debug\WindowsFormsApp_all.Properties.Resources.resources
+C:\Users\Master1203\Pictures\Camera Roll\PHEERAPHAT.S2\WindowsFormsApp-all\WindowsFormsApp-all\obj\Debug\WindowsFormsApp-all.csproj.GenerateResource.cache
+C:\Users\Master1203\Pictures\Camera Roll\PHEERAPHAT.S2\WindowsFormsApp-all\WindowsFormsApp-all\obj\Debug\WindowsFormsApp-all.csproj.CoreCompileInputs.cache
+C:\Users\Master1203\Pictures\Camera Roll\PHEERAPHAT.S2\WindowsFormsApp-all\WindowsFormsApp-all\obj\Debug\WindowsFormsApp-all.exe
+C:\Users\Master1203\Pictures\Camera Roll\PHEERAPHAT.S2\WindowsFormsApp-all\WindowsFormsApp-all\obj\Debug\WindowsFormsApp-all.pdb
+C:\Users\Master1203\Pictures\Camera Roll\PHEERAPHAT.S2\WindowsFormsApp-all\WindowsFormsApp-all\obj\Debug\WindowsFormsApp_all.Form4.resources
+D:\PHEERAPHAT.S2\WindowsFormsApp-all\WindowsFormsApp-all\obj\Debug\WindowsFormsApp_all.Form4.resources
+D:\PHEERAPHAT.S2\WindowsFormsApp-all\WindowsFormsApp-all\obj\Debug\WindowsFormsApp_all.Form5.resources
